@@ -1,0 +1,6 @@
+{
+  "name": "de-anchor",
+  "version": "1.0.0",
+  "description": "Extract the intent behind examples and check briefs for unwanted echoes.",
+  "skills": "./skills/"
+}

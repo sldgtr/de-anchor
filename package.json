@@ -1,0 +1,32 @@
+{
+  "name": "@sldgtr/de-anchor",
+  "version": "1.0.0",
+  "description": "Extract the intent behind examples and check briefs for unwanted echoes.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {},
+  "bin": {
+    "de-anchor": "./bin/de-anchor.mjs"
+  },
+  "exports": "./src/index.mjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sldgtr/de-anchor.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "README.zh-CN.md",
+    "SECURITY.md"
+  ]
+}
