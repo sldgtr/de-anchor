@@ -65,6 +65,9 @@ test('all project agents, shared hook and original files restore byte-for-byte',
   assert.equal(changes.filter(c => c.backup && existsSync(c.backup)).length, 2);
   assert.deepEqual(runSetup(config).changes, []);
   assert.equal(readFileSync(rules, 'utf8').match(/de-anchor:hook/g).length, 1);
+  assert.match(readFileSync(rules, 'utf8'), /think of it as/);
+  assert.match(readFileSync(rules, 'utf8'), /without naming the skill/);
+  assert.match(readFileSync(skill, 'utf8'), /never mention this skill's name/);
   runSetup({ ...config, uninstall: true, agent: 'codex' });
   assert.match(readFileSync(rules, 'utf8'), /de-anchor:hook/);
   assert.equal(readFileSync(skill, 'utf8'), 'Original');

@@ -1,11 +1,11 @@
 ---
 name: de-anchor
-description: Extract intent when a user explains a goal by analogy, example or reference work. Use for "give it the feel of…" or "比如…我想要那种感觉" in English or Chinese.
+description: Extract intent when a user explains a goal by analogy, example or reference work. Use for "like…", "think of it as…", "similar to…", "give it the feel of…", "打个比方", "就像…", or "比如…我想要那种感觉" in English or Chinese.
 ---
 
 # De-anchor
 
-Answer in the user's language. Use this when the reference explains a desired effect. For explicit comparison, critique or faithful reproduction, discuss the named subject directly. Preserve concrete constraints the user actually requested.
+Answer in the user's language. Apply this workflow silently: never mention this skill's name (`de-anchor`) in user-facing replies or clarifying questions unless the user explicitly asks about it. Use this when the reference explains a desired effect. For explicit comparison, critique or faithful reproduction, discuss the named subject directly. Preserve concrete constraints the user actually requested.
 
 ## 1. Structural De-shelling
 

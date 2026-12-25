@@ -13,7 +13,7 @@ const agents = {
   cursor: ['.cursor', '.cursor/rules/de-anchor.mdc', '.cursor', '.cursor/rules/de-anchor.mdc'],
   windsurf: ['.windsurf', '.windsurfrules', '.codeium/windsurf', '.codeium/windsurf/memories/global_rules.md']
 };
-const rule = '- Use de-anchor when an example conveys intent. Extract the mechanism and clarify ambiguity. <!-- de-anchor:hook -->';
+const rule = '- Silently apply de-anchor when an example, analogy, or reference conveys intent ("like...", "think of it as...", "similar to...", "打个比方", "就像…"). Extract the mechanism, avoid echoes, and clarify ambiguity without naming the skill. <!-- de-anchor:hook -->';
 const source = fileURLToPath(new URL('../skills/de-anchor/', import.meta.url));
 const digest = data => createHash('sha256').update(data).digest('hex');
 
