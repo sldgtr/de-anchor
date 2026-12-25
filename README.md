@@ -7,19 +7,21 @@ When a user gives an example, find out which effect matters before designing aro
 ## Quick start
 
 ```sh
-npx @sldgtr/de-anchor check --text "Show the cost before commitment." --ban "rehearsal,stage"
+git clone https://github.com/sldgtr/de-anchor.git
+cd de-anchor
+node bin/de-anchor.mjs check --text "Show the cost before commitment." --ban "rehearsal,stage"
 ```
 
-From a checkout, replace `npx @sldgtr/de-anchor` with `node bin/de-anchor.mjs`. Checks return JSON. Exit 0 means no matches, 1 flags a literal substring, echo or negative reminder, and 2 indicates an error. Review disguised copying manually. The CLI does not launch agents.
+No `npm install` or API key is required. Checks return JSON. Exit 0 means no matches, 1 flags a literal substring, echo or negative reminder, and 2 indicates an error. Review disguised copying manually. The CLI does not launch agents.
 
 ## Setup
 
 Preview, install, then remove when finished. The optional hook adds one marked instruction line.
 
 ```sh
-npx @sldgtr/de-anchor setup --agent codex --hook
-npx @sldgtr/de-anchor setup --agent codex --hook --apply
-npx @sldgtr/de-anchor setup --agent codex --uninstall --apply
+node bin/de-anchor.mjs setup --agent codex --hook
+node bin/de-anchor.mjs setup --agent codex --hook --apply
+node bin/de-anchor.mjs setup --agent codex --uninstall --apply
 ```
 
 Use lowercase agent names or `all`. Project scope defaults to the working directory. `--scope global` uses your home. Append `/skills/de-anchor` to each base. Rule discovery depends on the client and version.
@@ -38,10 +40,10 @@ Keep `.de-anchor-install/` and timestamped `.bak` files private and in place for
 ## Checks and memory
 
 ```sh
-npx @sldgtr/de-anchor check --file brief.md --ban "carousel,parade"
-npx @sldgtr/de-anchor detect
-npx @sldgtr/de-anchor card --title "Timing" --body "Show the cost before commitment." --source-domain planning
-npx @sldgtr/de-anchor recall --query cost
+node bin/de-anchor.mjs check --file brief.md --ban "carousel,parade"
+node bin/de-anchor.mjs detect
+node bin/de-anchor.mjs card --title "Timing" --body "Show the cost before commitment." --source-domain planning
+node bin/de-anchor.mjs recall --query cost
 ```
 
 Cards are new Markdown files in `.memory/` by default. Use `--dir` to select a vault folder. Local recall searches body text and skips YAML metadata. Only `recall --remote` sends queries to `DE_ANCHOR_MEMORY_URL`. See [memory adapters](skills/de-anchor/references/memory-adapters.md).
